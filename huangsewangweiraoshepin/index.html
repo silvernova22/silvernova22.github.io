@@ -1,0 +1,726 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄色网_射频日韩_黄色网安全访问与资源导航</title>
+<meta name="description" content="黄色网围绕射频日韩资源建设安全访问能力，提供频道导航、移动端体验优化、内容合规筛查与访问说明，帮助用户有序检索站内资源。">
+<meta name="keywords" content="黄色网,射频日韩,频道导航,安全访问,资源检索,移动端优化">
+<link rel="canonical" href="https://www.yellownet.cn/">
+<style>
+:root{
+  --primary:#f2a900;
+  --primary-dark:#b77600;
+  --primary-soft:#fff4d6;
+  --ink:#1d2433;
+  --ink-soft:#4a5568;
+  --line:#e4e8f0;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --accent:#2f6bff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(29,36,51,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover,a:focus{color:var(--primary);text-decoration:underline;outline:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0;gap:1rem}
+.logo{font-weight:800;font-size:1.3rem;letter-spacing:.5px;color:var(--ink);display:flex;align-items:center;gap:.5rem}
+.logo span.mark{width:1.6rem;height:1.6rem;border-radius:8px;background:linear-gradient(135deg,var(--primary),#ffd24d);display:inline-block}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .8rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+nav.primary ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0;font-size:.95rem}
+nav.primary a{padding:.35rem .1rem;border-bottom:2px solid transparent;color:var(--ink-soft)}
+nav.primary a:hover,nav.primary a:focus{border-bottom-color:var(--primary);color:var(--ink)}
+.hero{
+  background:radial-gradient(circle at 15% 15%,#ffe8a8 0,transparent 45%),
+             radial-gradient(circle at 85% 0,#dbe7ff 0,transparent 40%),
+             linear-gradient(160deg,#fffdf5,#f2f6ff);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.3;margin:.2rem 0 1rem}
+.hero h1 em{font-style:normal;color:var(--primary-dark)}
+.hero p.lead{font-size:1.02rem;color:var(--ink-soft);margin-bottom:1.4rem}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.badge{background:var(--primary-soft);color:var(--primary-dark);border:1px solid #f0d38a;border-radius:999px;padding:.2rem .8rem;font-size:.82rem;font-weight:600}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:10px;padding:.7rem 1.3rem;font-weight:600;border:1px solid transparent;
+  cursor:pointer;font-size:.95rem;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--primary);color:#1d1400;box-shadow:0 6px 16px rgba(242,169,0,.35)}
+.btn-primary:hover{background:#ffbe1f;transform:translateY(-2px)}
+.btn-ghost{background:var(--card);border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--primary);color:var(--primary-dark);transform:translateY(-2px)}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-soft);padding:.6rem .9rem}
+section{padding:3rem 0}
+.section-head{margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.3rem,2.6vw,1.8rem);margin:.2rem 0 .5rem}
+.section-head p{color:var(--ink-soft);margin:0;max-width:60ch}
+.eyebrow{font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--primary-dark);text-transform:uppercase}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:0 2px 8px rgba(29,36,51,.04);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f0d38a}
+.card h3{margin:.2rem 0 .5rem;font-size:1.05rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.card .tag{font-size:.75rem;color:var(--primary-dark);font-weight:700}
+.media-card{overflow:hidden;padding:0}
+.media-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.media-card .body{padding:1rem 1.1rem}
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.search-box{flex:1 1 240px;display:flex;gap:.5rem}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.95rem;
+  background:var(--card);color:var(--ink);
+}
+.search-box input:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px rgba(242,169,0,.18)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  border-radius:999px;padding:.35rem .9rem;font-size:.85rem;cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#1d1400;font-weight:700}
+.list-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;
+  display:flex;flex-direction:column;gap:.55rem;transition:box-shadow .2s ease,transform .2s ease;
+}
+.item:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.item h3{margin:0;font-size:1rem}
+.item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.item .meta{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;font-size:.8rem;color:var(--ink-soft)}
+.item .meta .pill{background:#f0f4ff;color:#2f4f9e;border-radius:6px;padding:.1rem .5rem;font-weight:700}
+.actions{display:flex;gap:.5rem;margin-top:.3rem}
+.act{
+  border:1px solid var(--line);background:#fbfcfe;border-radius:8px;padding:.3rem .65rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-soft);transition:all .16s ease;display:inline-flex;gap:.3rem;align-items:center;
+}
+.act:hover{border-color:var(--primary);color:var(--primary-dark)}
+.act.liked{background:#fff4d6;border-color:#f0c268;color:var(--primary-dark);font-weight:700}
+.act.saved{background:#e8f0ff;border-color:#a9c1ff;color:#2f4f9e;font-weight:700}
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.news-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem}
+.news-item time{font-size:.78rem;color:var(--ink-soft)}
+.news-item h3{font-size:1rem;margin:.35rem 0 .45rem}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:.9rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#fbfcff}
+.faq-q .icon{transition:transform .2s ease;color:var(--primary-dark);font-weight:700}
+.faq-item[open] .icon{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.92rem;margin:0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;background:linear-gradient(135deg,#1d2433,#2b3448);color:#eef1f8;border-radius:20px;padding:1.8rem}
+.stat b{display:block;font-size:1.7rem;color:#ffd24d}
+.stat span{font-size:.85rem;color:#c3cad8}
+.cta-band{background:linear-gradient(135deg,#fff4d6,#e8f0ff);border:1px solid var(--line);border-radius:20px;padding:2rem;display:grid;grid-template-columns:1.3fr .7fr;gap:1.5rem;align-items:center}
+footer.site{background:#171c28;color:#c7cedb;padding:2.5rem 0 1.4rem;margin-top:1rem}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer.site a{color:#c7cedb}
+footer.site a:hover{color:#ffd24d}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.5rem}
+.foot-grid p,.foot-grid li{font-size:.88rem;color:#a8b2c4}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.copyright{border-top:1px solid #2a3245;margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;color:#8e99ad;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;background:var(--primary);color:#1d1400;
+  font-size:1.1rem;font-weight:800;cursor:pointer;box-shadow:0 8px 20px rgba(242,169,0,.4);
+  opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;transform:translateY(10px);
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:1.8rem;transform:translate(-50%,20px);
+  background:#1d2433;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .22s ease,transform .22s ease;z-index:80;
+  box-shadow:0 10px 24px rgba(0,0,0,.2);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(23,28,40,.55);display:none;align-items:center;justify-content:center;
+  z-index:90;padding:1rem;
+}
+.modal.open{display:flex}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.25);
+  max-height:88vh;overflow:auto;
+}
+.modal-box h3{margin-top:0}
+.modal-box p{color:var(--ink-soft);font-size:.93rem}
+.modal-close{float:right;border:0;background:#f2f4f8;border-radius:8px;width:2rem;height:2rem;cursor:pointer;font-size:1rem}
+.form-row{display:grid;gap:.5rem;margin:.8rem 0}
+.form-row input,.form-row textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.93rem;font-family:inherit;
+}
+.form-row textarea{min-height:90px;resize:vertical}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  html{font-size:15.5px}
+  .nav-toggle{display:inline-flex}
+  nav.primary{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow)}
+  nav.primary.open{display:block}
+  nav.primary ul{flex-direction:column;gap:0;padding:.4rem 5vw}
+  nav.primary li{border-bottom:1px solid var(--line)}
+  nav.primary li:last-child{border-bottom:0}
+  nav.primary a{display:block;padding:.75rem 0}
+  .logo{font-size:1.15rem}
+  .grid-3,.grid-2,.list-grid,.news-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr;padding:1.2rem}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+  .hero{padding:2.2rem 0 1.8rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="黄色网首页"><span class="mark" aria-hidden="true"></span>黄色网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#channels">频道导航</a></li>
+        <li><a href="#resources">资源检索</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="badge-row">
+          <span class="badge">射频日韩资源</span>
+          <span class="badge">安全访问</span>
+          <span class="badge">移动端优先</span>
+        </div>
+        <h1>黄色网：围绕<em>射频日韩</em>资源的<em>安全访问</em>与频道导航平台</h1>
+        <p class="lead">黄色网以清晰的信息架构组织站内资源，围绕射频日韩这一主题方向，提供频道分类、检索筛选、访问说明与合规提示。无论使用手机还是桌面设备，用户都可以按主题、时间与热度快速定位内容，并在稳定的页面体验中完成浏览。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#resources">开始检索资源</a>
+          <a class="btn btn-ghost" href="#faq">查看访问说明</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1100&q=70" alt="黄色网射频日韩频道在移动设备上的浏览界面示意" loading="lazy">
+        <figcaption>移动端浏览界面示意：频道、检索与筛选集中于同一视图。</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <section id="channels">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Channels</div>
+        <h2>频道导航：按主题方向组织射频日韩资源</h2>
+        <p>黄色网将射频日韩相关内容拆分为若干稳定的频道入口，每个频道都附带简短的说明与适用场景，方便用户在不熟悉站内结构时快速找到目标。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">频道一</span>
+          <h3>射频技术专题</h3>
+          <p>聚焦射频日韩主题下的基础原理、参数解读与应用场景，内容以条目式整理为主，适合第一次接触该方向的用户建立整体认识。</p>
+        </article>
+        <article class="card">
+          <span class="tag">频道二</span>
+          <h3>日韩内容聚合</h3>
+          <p>汇总以日韩为地域标签的资源条目，按更新时间和热度排序，页面内可直接切换排序方式，减少反复跳转。</p>
+        </article>
+        <article class="card">
+          <span class="tag">频道三</span>
+          <h3>访问与设备适配</h3>
+          <p>说明不同终端访问时需要注意的设置项，包括浏览器版本、网络环境与页面缩放行为，帮助用户获得一致体验。</p>
+        </article>
+        <article class="card">
+          <span class="tag">频道四</span>
+          <h3>合规与风险提示</h3>
+          <p>对站内资源的来源标注、版权说明与内容边界进行统一提示，用户在进入具体条目之前即可看到相关说明。</p>
+        </article>
+        <article class="card">
+          <span class="tag">频道五</span>
+          <h3>检索技巧</h3>
+          <p>介绍关键词组合、标签筛选与模糊匹配的使用方法，帮助用户缩小范围，提高在黄色网内查找射频日韩资源的效率。</p>
+        </article>
+        <article class="card">
+          <span class="tag">频道六</span>
+          <h3>更新日志</h3>
+          <p>记录频道结构调整、页面样式优化与功能上线情况，让长期使用的用户了解站点的变化节奏。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="resources">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Search</div>
+        <h2>资源检索：关键词、标签与排序的组合使用</h2>
+        <p>在下方输入关键词即可对当前资源条目进行前端过滤。点击标签可以按主题快速切换，结果数量会实时更新，无需刷新页面。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索资源</label>
+          <input id="searchInput" type="search" placeholder="输入关键词，例如：射频、日韩、频道、安全" autocomplete="off">
+          <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="chips" id="chipGroup" role="group" aria-label="标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="射频" aria-pressed="false">射频</button>
+          <button class="chip" data-tag="日韩" aria-pressed="false">日韩</button>
+          <button class="chip" data-tag="访问" aria-pressed="false">访问</button>
+          <button class="chip" data-tag="检索" aria-pressed="false">检索</button>
+        </div>
+      </div>
+      <p id="resultCount" style="font-size:.86rem;color:#4a5568;margin:0 0 1rem">当前显示 6 条资源</p>
+
+      <div class="list-grid" id="resourceList">
+        <article class="item" data-tags="射频 检索">
+          <h3>射频素材库条目结构与字段说明</h3>
+          <p>说明每个资源条目的标题、标签、更新时间和来源字段，帮助用户判断资源是否符合需求。</p>
+          <div class="meta"><span class="pill">射频</span><span class="pill">检索</span><span>2026-11-28</span></div>
+          <div class="actions">
+            <button class="act like-btn" data-count="128" type="button">♥ 点赞 <span class="num">128</span></button>
+            <button class="act save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item" data-tags="日韩 访问">
+          <h3>日韩频道在移动端的浏览路径</h3>
+          <p>梳理从首页进入到具体条目的完整路径，并说明返回与定位的历史记录方式。</p>
+          <div class="meta"><span class="pill">日韩</span><span class="pill">访问</span><span>2026-11-25</span></div>
+          <div class="actions">
+            <button class="act like-btn" data-count="96" type="button">♥ 点赞 <span class="num">96</span></button>
+            <button class="act save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item" data-tags="射频 访问">
+          <h3>黄色网访问速度与缓存说明</h3>
+          <p>介绍页面资源加载顺序、图片懒加载与缓存策略，帮助用户理解不同网络下的表现差异。</p>
+          <div class="meta"><span class="pill">射频</span><span class="pill">访问</span><span>2026-11-20</span></div>
+          <div class="actions">
+            <button class="act like-btn" data-count="74" type="button">♥ 点赞 <span class="num">74</span></button>
+            <button class="act save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item" data-tags="日韩 检索">
+          <h3>关键词组合检索的常见误区</h3>
+          <p>通过实例说明如何避免过长关键词导致结果为空，并给出更易命中的组合方式。</p>
+          <div class="meta"><span class="pill">日韩</span><span class="pill">检索</span><span>2026-11-16</span></div>
+          <div class="actions">
+            <button class="act like-btn" data-count="88" type="button">♥ 点赞 <span class="num">88</span></button>
+            <button class="act save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item" data-tags="射频 日韩">
+          <h3>射频日韩主题的标签体系设计</h3>
+          <p>标签从技术、地域、访问方式三个维度设置，兼顾精确性与覆盖范围，减少重复归类。</p>
+          <div class="meta"><span class="pill">射频</span><span class="pill">日韩</span><span>2026-11-12</span></div>
+          <div class="actions">
+            <button class="act like-btn" data-count="141" type="button">♥ 点赞 <span class="num">141</span></button>
+            <button class="act save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item" data-tags="访问 检索">
+          <h3>收藏与历史记录的使用建议</h3>
+          <p>推荐在长列表浏览时先收藏后精读，配合检索框快速回到收藏内容，提高回访效率。</p>
+          <div class="meta"><span class="pill">访问</span><span class="pill">检索</span><span>2026-11-08</span></div>
+          <div class="actions">
+            <button class="act like-btn" data-count="63" type="button">♥ 点赞 <span class="num">63</span></button>
+            <button class="act save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Updates</div>
+        <h2>行业资讯与站点动态</h2>
+        <p>以下内容围绕射频日韩方向的信息变化与黄色网站点自身更新展开，帮助用户了解近期值得关注的变化。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-12-03">2026-12-03</time>
+          <h3>移动端首屏加载优化完成</h3>
+          <p>频道页图片改为延迟加载，首屏关键样式内联处理，弱网环境下的可见内容出现时间有所提前。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-29">2026-11-29</time>
+          <h3>射频专题频道补充参数说明</h3>
+          <p>新增射频条目中的参数解释段落，便于用户在不离开页面的情况下理解条目描述中的专业表述。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-24">2026-11-24</time>
+          <h3>标签筛选支持多选组合</h3>
+          <p>检索区标签可以按主题叠加选择，筛选结果会同步刷新计数，帮助用户更快锁定目标范围。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-18">2026-11-18</time>
+          <h3>访问说明页面调整结构</h3>
+          <p>将设备适配、浏览器版本与网络环境三类说明分栏展示，阅读顺序更清晰，查找成本更低。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">About</div>
+        <h2>关于黄色网：以检索效率和访问体验为核心</h2>
+        <p>黄色网定位为面向中文用户的信息导航站点，射频日韩是当前的重点内容方向。站点在设计上坚持移动端优先，使用流式布局与弹性图片，保证不同屏幕宽度下的阅读质量。</p>
+      </div>
+      <div class="stats" aria-label="站点数据概览">
+        <div class="stat"><b>6</b><span>主要频道入口</span></div>
+        <div class="stat"><b>3</b><span>标签筛选维度</span></div>
+        <div class="stat"><b>2</b><span>终端适配类型</span></div>
+        <div class="stat"><b>0</b><span>强制刷新依赖</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">FAQ</div>
+        <h2>常见问题</h2>
+        <p>下列关于黄色网访问与射频日韩资源的常见问题，点击标题即可展开查看说明。</p>
+      </div>
+
+      <details class="faq-item">
+        <summary class="faq-q">黄色网的频道结构如何安排？<span class="icon" aria-hidden="true">+</span></summary>
+        <p class="faq-a">站点围绕射频日韩主题设置六个主要频道，分别覆盖技术专题、地域聚合、访问适配、合规提示、检索技巧与更新日志，频道之间以统一卡片样式呈现，便于对比和跳转。</p>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">搜索框支持哪些类型的输入？<span class="icon" aria-hidden="true">+</span></summary>
+        <p class="faq-a">搜索框对资源标题、摘要和标签做前端匹配，输入中文关键词即可实时过滤；若需要更窄的结果，可以配合上方标签按钮叠加筛选。</p>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">点赞与收藏状态会保存吗？<span class="icon" aria-hidden="true">+</span></summary>
+        <p class="faq-a">点赞数为当前页面内的即时计数，点击后数字变化并附带高亮状态；收藏按钮用于标记条目，当前会话内保持选中样式，方便回看时识别。</p>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">在手机上看页面需要注意什么？<span class="icon" aria-hidden="true">+</span></summary>
+        <p class="faq-a">页面已配置视口参数并采用流式布局，多数情况下无需手动缩放。若字体显示偏小，可调整系统字体大小，页面会随之重新排版。</p>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">如何反馈条目信息有误？<span class="icon" aria-hidden="true">+</span></summary>
+        <p class="faq-a">页面顶部的检索区下方提供反馈入口，填写条目名称与问题描述后提交，我们会在核对后对字段说明进行修正。</p>
+      </details>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 style="margin-top:0">提交条目或反馈建议</h2>
+          <p style="color:#4a5568;margin:.4rem 0 0">如果你发现射频日韩相关条目的描述、标签或访问说明存在遗漏，欢迎通过反馈入口提交。黄色网会持续整理并更新站内信息。</p>
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-primary" id="openFeedback" type="button">提交反馈</button>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>黄色网</h3>
+        <p>面向中文用户的资源导航站点，聚焦射频日韩方向，提供频道导航、检索筛选、访问说明与合规提示，致力于在移动端与桌面端都保持清晰的信息层级。</p>
+      </div>
+      <div>
+        <h3>频道</h3>
+        <ul>
+          <li><a href="#channels">频道导航</a></li>
+          <li><a href="#resources">资源检索</a></li>
+          <li><a href="#news">行业资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用说明</h3>
+        <ul>
+          <li><a href="#faq">移动端浏览</a></li>
+          <li><a href="#faq">关键词检索</a></li>
+          <li><a href="#faq">标签筛选</a></li>
+          <li><a href="#about">站点定位</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><button class="act" id="footFeedback" type="button" style="border:0;background:transparent;padding:0;color:#c7cedb">反馈问题</button></li>
+          <li><button class="act" id="footCopy" type="button" style="border:0;background:transparent;padding:0;color:#c7cedb">复制链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 黄色网 · 射频日韩频道导航</span>
+      <span>页面内容仅用于信息索引与检索说明</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="feedbackModal" aria-hidden="true" role="dialog" aria-labelledby="fbTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="closeFeedback" type="button" aria-label="关闭">✕</button>
+    <h3 id="fbTitle">提交反馈</h3>
+    <p>请填写你发现的条目名称与具体问题，我们会在核对后更新站内说明。</p>
+    <form id="feedbackForm">
+      <div class="form-row">
+        <label for="fbItem">条目名称</label>
+        <input id="fbItem" type="text" placeholder="例如：射频素材库条目结构与字段说明" required>
+      </div>
+      <div class="form-row">
+        <label for="fbDesc">问题描述</label>
+        <textarea id="fbDesc" placeholder="请简要描述需要修正的信息" required></textarea>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-primary" type="submit">提交</button>
+        <button class="btn btn-ghost" type="button" id="cancelFeedback">取消</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"黄色网",
+  "url":"https://www.yellownet.cn/",
+  "description":"黄色网围绕射频日韩资源提供频道导航、检索筛选与安全访问说明，适配移动端与桌面端浏览。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"黄色网",
+    "url":"https://www.yellownet.cn/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.yellownet.cn/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultCount = document.getElementById('resultCount');
+  var items = Array.prototype.slice.call(document.querySelectorAll('#resourceList .item'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var text = item.textContent.toLowerCase();
+      var tags = (item.getAttribute('data-tags') || '').split(/\s+/);
+      var matchTag = (currentTag === '全部') || tags.indexOf(currentTag) !== -1;
+      var matchKw = kw === '' || text.indexOf(kw) !== -1;
+      var show = matchTag && matchKw;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultCount.textContent = visible === 0
+      ? '没有匹配的资源，请调整关键词或切换标签'
+      : '当前显示 ' + visible + ' 条资源';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if(resultCount.textContent.indexOf('没有匹配') === 0){
+      showToast('未找到匹配结果，换个关键词试试');
+    }
+  });
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      if(liked){ count++; btn.querySelector('span').textContent = count; }
+      else { count--; btn.querySelector('span').textContent = count; }
+      btn.setAttribute('data-count', count);
+      btn.innerHTML = (liked ? '♥ 已赞 <span class="num">' + count + '</span>' : '♥ 点赞 <span class="num">' + count + '</span>');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); })
+        .catch(function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('页面链接已复制'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyLink').addEventListener('click', copyLink);
+  document.getElementById('footCopy').addEventListener('click', copyLink);
+
+  /* 反馈弹窗 */
+  var modal = document.getElementById('feedbackModal');
+  var feedbackForm = document.getElementById('feedbackForm');
+  function openModal(){
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden','false');
+    document.getElementById('fbItem').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('openFeedback').addEventListener('click', openModal);
+  document.getElementById('footFeedback').addEventListener('click', openModal);
+  document.getElementById('closeFeedback').addEventListener('click', closeModal);
+  document.getElementById('cancelFeedback').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  feedbackForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    feedbackForm.reset();
+    showToast('反馈已提交，感谢你的建议');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
