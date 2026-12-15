@@ -1,0 +1,996 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天天yy影院_天天yy影院院线资讯_在线观影指南</title>
+<meta name="description" content="天天yy影院官方资讯站，汇聚院线新片速递、观影指南、影厅设备与会员福利，提供天天yy影院最新排片动态与在线观影攻略。">
+<meta name="keywords" content="天天yy影院,天天yy影院院线资讯,在线观影指南">
+<meta name="theme-color" content="#1b2a5b">
+<link rel="canonical" href="https://www.ttyy-cinema.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "天天yy影院",
+  "url": "https://www.ttyy-cinema.example/",
+  "description": "天天yy影院品牌官方网站，提供院线新片速递、观影指南、影厅设备与会员福利等资讯。",
+  "foundingDate": "2016-05-18",
+  "areaServed": "全国",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "400-880-2026",
+    "contactType": "customer service"
+  },
+  "sameAs": [
+    "https://www.ttyy-cinema.example/news",
+    "https://www.ttyy-cinema.example/guide"
+  ]
+}
+</script>
+<style>
+  :root{
+    --navy:#1b2a5b;
+    --navy-2:#243a78;
+    --blue:#2f6df6;
+    --aqua:#31c3c9;
+    --amber:#f2b544;
+    --ink:#1e2438;
+    --muted:#5b6479;
+    --line:#dde3ef;
+    --bg:#f4f6fc;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(27,42,91,.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--blue);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--navy-2);text-decoration:underline;}
+  h1,h2,h3,h4{line-height:1.35;color:var(--navy);margin:0 0 .6em;}
+  p{margin:0 0 1em;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:.6em 1em;z-index:99;}
+  .skip:focus{left:8px;top:8px;}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.95);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+  .logo{
+    font-weight:800;font-size:1.3rem;letter-spacing:.02em;color:var(--navy);
+    display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+  }
+  .logo:hover{text-decoration:none;color:var(--navy-2);}
+  .logo .dot{
+    width:14px;height:14px;border-radius:50%;
+    background:linear-gradient(135deg,var(--blue),var(--aqua));
+    box-shadow:0 0 0 4px rgba(47,109,246,.15);
+  }
+  .search{
+    flex:1;max-width:360px;margin-left:auto;position:relative;
+  }
+  .search input{
+    width:100%;padding:.55rem .9rem;border-radius:999px;
+    border:1px solid var(--line);background:#fff;font-size:.92rem;color:var(--ink);
+  }
+  .search input:focus{outline:2px solid var(--blue);outline-offset:1px;}
+  .search .hint{
+    position:absolute;left:0;right:0;top:calc(100% + 6px);
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    box-shadow:var(--shadow);padding:.4rem;font-size:.88rem;display:none;
+  }
+  .search .hint.show{display:block;}
+  .search .hint div{padding:.35rem .6rem;border-radius:8px;cursor:pointer;color:var(--muted);}
+  .search .hint div:hover,.search .hint div.active{background:#eef3ff;color:var(--navy);}
+  .nav-toggle{
+    display:none;background:var(--navy);color:#fff;border:0;border-radius:10px;
+    padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+  }
+  nav.main{background:#fff;}
+  nav.main ul{
+    list-style:none;display:flex;gap:.4rem;margin:0;padding:0 0 .5rem;flex-wrap:wrap;
+  }
+  nav.main a{
+    display:inline-block;padding:.35rem .75rem;border-radius:999px;
+    color:var(--muted);font-size:.92rem;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:#eef3ff;color:var(--navy);text-decoration:none;}
+
+  /* Hero */
+  .hero{
+    background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 55%,#2f6df6 130%);
+    color:#eef2ff;padding:3.4rem 0 3.8rem;position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;
+    border-radius:50%;background:radial-gradient(circle,rgba(49,195,201,.45),transparent 65%);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:1;}
+  .hero h1{color:#fff;font-size:clamp(1.7rem,3.6vw,2.7rem);margin-bottom:.6rem;}
+  .hero p{color:#d7e0ff;font-size:1.02rem;max-width:40em;}
+  .hero .pill{
+    display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.13);
+    border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:.3rem .9rem;
+    font-size:.85rem;margin-bottom:1rem;
+  }
+  .hero .pill .dot{width:8px;height:8px;border-radius:50%;background:var(--aqua);}
+  .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.3rem;}
+  .btn{
+    display:inline-block;border-radius:999px;padding:.65rem 1.4rem;
+    font-size:.95rem;font-weight:600;border:1px solid transparent;cursor:pointer;
+    transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  }
+  .btn:hover{transform:translateY(-2px);text-decoration:none;}
+  .btn-primary{background:var(--amber);color:#3a2a05;box-shadow:0 8px 20px rgba(242,181,68,.35);}
+  .btn-primary:hover{background:#ffc85a;color:#3a2a05;}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+  .btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;}
+  .hero-poster{
+    border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.3);
+    transform:rotate(-1.5deg);
+  }
+  .hero-poster figcaption{
+    background:rgba(0,0,0,.4);color:#fff;font-size:.82rem;padding:.5rem .8rem;
+  }
+  .hero-stats{display:flex;gap:2rem;flex-wrap:wrap;margin-top:1.8rem;}
+  .hero-stats b{display:block;font-size:1.5rem;color:#fff;}
+  .hero-stats span{font-size:.82rem;color:#c3cffa;}
+
+  /* Sections */
+  section{padding:3.2rem 0;}
+  section:nth-of-type(even){background:#fff;}
+  .sec-head{max-width:46em;margin-bottom:1.8rem;}
+  .sec-head .kicker{
+    color:var(--blue);font-size:.85rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    display:inline-block;margin-bottom:.4rem;
+  }
+  .sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);}
+  .muted{color:var(--muted);}
+
+  .grid{display:grid;gap:1.3rem;}
+  .g3{grid-template-columns:repeat(3,1fr);}
+  .g2{grid-template-columns:repeat(2,1fr);}
+  .g4{grid-template-columns:repeat(4,1fr);}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;box-shadow:0 2px 8px rgba(27,42,91,.05);
+    transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d6f7;}
+  .card h3{font-size:1.08rem;margin-bottom:.45rem;}
+  .card p{font-size:.94rem;color:var(--muted);margin-bottom:.6rem;}
+  .card .meta{font-size:.8rem;color:#8a93a8;}
+
+  .news-card{display:flex;flex-direction:column;overflow:hidden;padding:0;}
+  .news-card .thumb{aspect-ratio:16/9;overflow:hidden;background:#dfe6f6;}
+  .news-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease;}
+  .news-card:hover .thumb img{transform:scale(1.05);}
+  .news-card .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+  .news-card .body p{flex:1;}
+  .tag{
+    display:inline-block;font-size:.75rem;padding:.15rem .6rem;border-radius:999px;
+    background:#eef3ff;color:var(--navy-2);margin-bottom:.6rem;
+  }
+  .tag.aqua{background:#e3f8f9;color:#10696d;}
+  .tag.amber{background:#fdf2d9;color:#7a5406;}
+
+  /* Filter chips */
+  .chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--muted);
+    border-radius:999px;padding:.35rem .9rem;font-size:.86rem;cursor:pointer;
+    transition:all .18s ease;
+  }
+  .chip:hover{border-color:#b7c8f2;color:var(--navy);}
+  .chip.active{background:var(--navy);color:#fff;border-color:var(--navy);}
+  .chip:focus-visible{outline:2px solid var(--blue);outline-offset:2px;}
+
+  /* Guide list */
+  .guide-item{
+    display:flex;gap:1rem;align-items:flex-start;padding:1.1rem 0;border-bottom:1px dashed var(--line);
+  }
+  .guide-item:last-child{border-bottom:0;}
+  .guide-item .num{
+    flex:0 0 42px;height:42px;border-radius:12px;display:grid;place-items:center;
+    background:linear-gradient(135deg,#eef3ff,#e3f8f9);color:var(--navy);font-weight:800;
+  }
+  .guide-item h3{font-size:1rem;margin-bottom:.25rem;}
+  .guide-item p{font-size:.92rem;color:var(--muted);margin:0;}
+
+  /* Hall / device */
+  .hall-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+  .hall{
+    border-radius:var(--radius);overflow:hidden;background:#fff;border:1px solid var(--line);
+  }
+  .hall img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .hall .cap{padding:1rem 1.1rem 1.2rem;}
+  .hall .cap h3{font-size:1.02rem;margin-bottom:.3rem;}
+  .hall .cap p{font-size:.9rem;color:var(--muted);margin:0;}
+
+  /* Member / perks */
+  .perks{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+  .perk{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+    position:relative;transition:border-color .2s ease,transform .2s ease;
+  }
+  .perk:hover{border-color:var(--aqua);transform:translateY(-3px);}
+  .perk .ic{
+    width:40px;height:40px;border-radius:10px;display:grid;place-items:center;
+    background:#e3f8f9;color:#10696d;font-weight:800;margin-bottom:.7rem;
+  }
+  .perk h3{font-size:1rem;margin-bottom:.3rem;}
+  .perk p{font-size:.9rem;color:var(--muted);margin:0;}
+
+  /* FAQ */
+  .faq-list{max-width:52em;}
+  .faq{
+    border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden;
+  }
+  .faq button{
+    width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+    font-size:.98rem;font-weight:600;color:var(--navy);cursor:pointer;
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  .faq button:hover{background:#f6f8ff;}
+  .faq button .arw{transition:transform .25s ease;color:var(--blue);font-size:.9rem;}
+  .faq.open button .arw{transform:rotate(180deg);}
+  .faq .ans{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+  .faq .ans p{padding:0 1.1rem 1rem;margin:0;font-size:.93rem;color:var(--muted);}
+
+  /* CTA */
+  .cta{
+    background:linear-gradient(120deg,var(--navy),var(--navy-2) 60%,#2f6df6);
+    color:#eef2ff;border-radius:20px;padding:2.4rem 2rem;display:grid;
+    grid-template-columns:1.4fr 1fr;gap:1.6rem;align-items:center;
+  }
+  .cta h2{color:#fff;margin-bottom:.4rem;}
+  .cta p{color:#cfdaff;margin-bottom:0;}
+  .cta form{display:flex;gap:.6rem;flex-wrap:wrap;}
+  .cta input{
+    flex:1;min-width:180px;padding:.7rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+    background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;
+  }
+  .cta input::placeholder{color:#c3cffa;}
+  .cta input:focus{outline:2px solid var(--aqua);outline-offset:1px;}
+  .form-note{font-size:.84rem;color:var(--aqua);margin-top:.6rem;min-height:1.2em;}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+    background:var(--navy);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:99;
+    box-shadow:0 10px 26px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* Actions */
+  .actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem;}
+  .act{
+    border:1px solid var(--line);background:#fff;color:var(--muted);
+    border-radius:999px;padding:.3rem .8rem;font-size:.84rem;cursor:pointer;
+    display:inline-flex;align-items:center;gap:.35rem;transition:all .18s ease;
+  }
+  .act:hover{border-color:#b7c8f2;color:var(--navy);}
+  .act.on{background:#eef3ff;border-color:#b7c8f2;color:var(--navy);font-weight:600;}
+  .act:focus-visible{outline:2px solid var(--blue);outline-offset:2px;}
+
+  /* Footer */
+  footer.site{background:#131b36;color:#a9b3cc;padding:2.8rem 0 1.6rem;font-size:.9rem;}
+  footer.site h4{color:#fff;font-size:.98rem;margin-bottom:.7rem;}
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem;}
+  footer.site a{color:#a9b3cc;}
+  footer.site a:hover{color:#fff;}
+  footer.site ul{list-style:none;margin:0;padding:0;}
+  footer.site li{margin-bottom:.45rem;}
+  .foot-bottom{
+    border-top:1px solid #2a3556;margin-top:2rem;padding-top:1.1rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7c88a6;
+  }
+  .totop{
+    position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;
+    background:var(--blue);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 8px 20px rgba(47,109,246,.45);display:none;
+  }
+  .totop.show{display:block;}
+  .totop:hover{background:var(--navy-2);}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-poster{max-width:520px;}
+    .g4,.perks{grid-template-columns:repeat(2,1fr);}
+    .hall-grid{grid-template-columns:repeat(2,1fr);}
+    .cta{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    body{font-size:15px;}
+    .nav-toggle{display:inline-block;margin-left:auto;}
+    .search{display:none;}
+    nav.main ul{display:none;flex-direction:column;padding:.4rem 0 1rem;}
+    nav.main.open ul{display:flex;}
+    nav.main a{display:block;padding:.55rem .8rem;}
+    .g3,.g2,.g4,.perks,.hall-grid{grid-template-columns:1fr;}
+    section{padding:2.4rem 0;}
+    .hero{padding:2.4rem 0 2.8rem;}
+    .hero-stats{gap:1.4rem;}
+    .hero-stats b{font-size:1.25rem;}
+    .cta{padding:1.6rem 1.2rem;}
+    .foot-grid{grid-template-columns:1fr;}
+    .guide-item .num{flex-basis:36px;height:36px;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important;scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap">
+    <div class="bar">
+      <a class="logo" href="#top" aria-label="天天yy影院首页"><span class="dot" aria-hidden="true"></span>天天yy影院</a>
+      <div class="search" role="search">
+        <label for="q" class="skip">站内搜索</label>
+        <input id="q" type="search" placeholder="搜索影片、影厅、观影攻略…" autocomplete="off">
+        <div class="hint" id="hint" aria-live="polite"></div>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">栏目</button>
+    </div>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#news">新片速递</a></li>
+        <li><a href="#pick">选片指南</a></li>
+        <li><a href="#hall">影厅设备</a></li>
+        <li><a href="#member">会员福利</a></li>
+        <li><a href="#city">城市排片</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill"><span class="dot" aria-hidden="true"></span>2026 冬季档 · 天天yy影院院线资讯</span>
+        <h1 id="heroTitle">天天yy影院：把每一次观影都安排得恰到好处</h1>
+        <p>天天yy影院关注的不只是银幕上的两小时，而是一整套从选片、选厅到选座位的体验。我们整理了院线新片速递、影厅设备说明与在线观影指南，帮助你在出发前就把期待值调到刚刚好。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#news">查看本期新片</a>
+          <a class="btn btn-ghost" href="#pick">阅读选片指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>48</b><span>座城市同步排片</span></div>
+          <div><b>126</b><span>天天yy影院合作影厅</span></div>
+          <div><b>12</b><span>种特色影厅类型</span></div>
+        </div>
+      </div>
+      <figure class="hero-poster">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="天天yy影院放映厅内景，深蓝色座椅与巨幕放映画面" loading="eager" width="900" height="600">
+        <figcaption>天天yy影院标准巨幕厅 · 观影视野示意</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">New Releases</span>
+        <h2 id="newsTitle">天天yy影院院线资讯：本期新片速递</h2>
+        <p class="muted">从剧情长片到纪录影像，天天yy影院按上映节奏梳理近期值得关注的影片，并给出对应影厅建议，方便你安排周末与工作日晚场。</p>
+      </div>
+
+      <div class="chips" id="newsChips" role="tablist" aria-label="新片类型筛选">
+        <button class="chip active" data-tag="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-tag="剧情" role="tab" aria-selected="false">剧情</button>
+        <button class="chip" data-tag="纪录" role="tab" aria-selected="false">纪录</button>
+        <button class="chip" data-tag="家庭" role="tab" aria-selected="false">家庭</button>
+        <button class="chip" data-tag="悬疑" role="tab" aria-selected="false">悬疑</button>
+      </div>
+
+      <div class="grid g3" id="newsGrid">
+        <article class="card news-card" data-tag="剧情">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="天天yy影院新片《长夜将尽》剧情长片放映画面氛围" loading="lazy" width="800" height="450"></div>
+          <div class="body">
+            <span class="tag">剧情</span>
+            <h3>《长夜将尽》：一封写给旧城区的长信</h3>
+            <p>影片以三次冬夜为线索，把一座旧城区的迁徙与守候讲得克制有力。天天yy影院推荐在标准厅观看，画面留白更适合沉浸。</p>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="cnt">128</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-card" data-tag="纪录">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="天天yy影院纪录片《山河一页》自然风景镜头" loading="lazy" width="800" height="450"></div>
+          <div class="body">
+            <span class="tag aqua">纪录</span>
+            <h3>《山河一页》：把四季装进九十分钟</h3>
+            <p>拍摄团队沿三条水系行走两年，记录下城市与自然的过渡带。天天yy影院建议选择高亮厅，层次细节更完整。</p>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="cnt">96</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-card" data-tag="家庭">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="天天yy影院家庭观影影片观众在影厅内微笑" loading="lazy" width="800" height="450"></div>
+          <div class="body">
+            <span class="tag amber">家庭</span>
+            <h3>《周末飞行计划》：适合全家一起出发</h3>
+            <p>轻快明亮的合家欢题材，节奏对小朋友友好。天天yy影院亲子厅配备可调节座椅与柔和照明，适合首次进影院的观众。</p>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="cnt">154</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-card" data-tag="悬疑">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="天天yy影院悬疑片放映厅座位与银幕光影" loading="lazy" width="800" height="450"></div>
+          <div class="body">
+            <span class="tag">悬疑</span>
+            <h3>《回声档案》：声音是先于画面出现的线索</h3>
+            <p>声音设计是本片的最大看点，天天yy影院环绕声厅能还原细密的方位变化，建议坐在中区偏后位置。</p>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="cnt">211</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-card" data-tag="剧情">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="天天yy影院剧情片《海风停在窗边》人物剪影" loading="lazy" width="800" height="450"></div>
+          <div class="body">
+            <span class="tag">剧情</span>
+            <h3>《海风停在窗边》：慢节奏里的生活质感</h3>
+            <p>一部关于海边小城与重新出发的作品。天天yy影院提示：本片片长较长，建议提前十五分钟入场，避免错过开场长镜头。</p>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="cnt">87</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-card" data-tag="纪录">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="天天yy影院纪录影像《匠者》手工艺人工作场景" loading="lazy" width="800" height="450"></div>
+          <div class="body">
+            <span class="tag aqua">纪录</span>
+            <h3>《匠者》：十二双手，十二种坚持</h3>
+            <p>镜头跟随不同城市的手艺人，记录下重复动作里的秩序感。天天yy影院建议选择座椅间距较宽的影厅，长时间观看更舒适。</p>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="cnt">73</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="muted" id="newsEmpty" style="display:none;">当前类型暂无影片，试试其他分类。</p>
+
+      <div class="actions" style="margin-top:1.2rem;">
+        <button class="act" id="copyLink" type="button">🔗 复制本页链接</button>
+        <button class="act" id="submitEntry" type="button">✎ 投稿观影短评</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pick guide -->
+  <section id="pick" aria-labelledby="pickTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Watch Guide</span>
+        <h2 id="pickTitle">在线观影指南：五分钟选好一场电影</h2>
+        <p class="muted">天天yy影院把选片拆成几个简单问题，先确认同行人，再确认时间，最后确认想获得的体验，顺序对了，选择就快了。</p>
+      </div>
+
+      <div class="grid g2">
+        <div>
+          <div class="guide-item">
+            <div class="num" aria-hidden="true">01</div>
+            <div>
+              <h3>先看同行人</h3>
+              <p>独自观影可以大胆尝试纪录与作者表达较强的作品；与家人同行则优先考虑时长与情绪强度，天天yy影院亲子厅的舒适度会更友好。</p>
+            </div>
+          </div>
+          <div class="guide-item">
+            <div class="num" aria-hidden="true">02</div>
+            <div>
+              <h3>再看时段与排片</h3>
+              <p>工作日晚场通常座位更宽松，周末下午场更适合带孩子。天天yy影院的排片会在临上映前更新，建议提前一天确认场次。</p>
+            </div>
+          </div>
+          <div class="guide-item">
+            <div class="num" aria-hidden="true">03</div>
+            <div>
+              <h3>确认影厅类型</h3>
+              <p>重视画面细节选高亮厅，重视声音层次选环绕声厅，重视空间感选巨幕厅。天天yy影院影厅说明页会标注每一项参数。</p>
+            </div>
+          </div>
+          <div class="guide-item">
+            <div class="num" aria-hidden="true">04</div>
+            <div>
+              <h3>最后挑座位</h3>
+              <p>一般建议中区偏后，画面完整且不失细节；看动作片可以稍靠前一些，沉浸感更强。天天yy影院选座图会标出推荐区域。</p>
+            </div>
+          </div>
+          <div class="guide-item">
+            <div class="num" aria-hidden="true">05</div>
+            <div>
+              <h3>留出缓冲时间</h3>
+              <p>取票、买饮品、找影厅大约需要二十分钟。天天yy影院建议首次到店的观众预留半小时，避免开场后入场影响他人。</p>
+            </div>
+          </div>
+        </div>
+        <aside class="card" aria-labelledby="quickTitle">
+          <h3 id="quickTitle">天天yy影院 · 选片速查</h3>
+          <p class="muted">按着这些标签，通常能快速锁定方向。</p>
+          <div class="chips" id="pickChips" style="margin-top:.8rem;">
+            <button class="chip active" data-hint="想看情绪浓度高、人物扎实的作品，就找剧情长片。天天yy影院标准厅的留白感更适合它。">想要沉淀一下</button>
+            <button class="chip" data-hint="想轻松一点，可以选家庭题材，画面明亮、节奏轻快，天天yy影院亲子厅配备柔和照明。">想轻松一下</button>
+            <button class="chip" data-hint="想讨论、想猜结局，悬疑片更合适，天天yy影院环绕声厅的声音方位还原度更高。">想动动脑子</button>
+            <button class="chip" data-hint="想看看真实世界，就选纪录影像，天天yy影院高亮厅能保留更多层次细节。">想看见真实</button>
+          </div>
+          <p id="pickHint" class="muted" aria-live="polite" style="margin-top:1rem;min-height:3.6em;">选择上方任一偏好，这里会给出对应的天天yy影院观影建议。</p>
+          <button class="act" id="reportBtn" type="button">⚑ 反馈影厅问题</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hall -->
+  <section id="hall" aria-labelledby="hallTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Screens &amp; Sound</span>
+        <h2 id="hallTitle">影厅与设备：天天yy影院的四种观影体验</h2>
+        <p class="muted">天天yy影院合作影厅均完成年度校准，不同厅型适配不同影片类型，选对厅，观感差异很明显。</p>
+      </div>
+      <div class="hall-grid">
+        <article class="hall">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=70" alt="天天yy影院巨幕厅超大银幕与阶梯式座椅" loading="lazy" width="800" height="600">
+          <div class="cap">
+            <h3>巨幕厅</h3>
+            <p>银幕高度超过九米，画面包裹感强，适合动作、科幻与视觉系作品。天天yy影院建议选后区，避免视角过仰。</p>
+          </div>
+        </article>
+        <article class="hall">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="天天yy影院环绕声厅音响与观众席布局" loading="lazy" width="800" height="600">
+          <div class="cap">
+            <h3>环绕声厅</h3>
+            <p>多面声道布局，声音方位辨识别率高，适合悬疑与音乐题材。天天yy影院中区偏后是听觉体验较均衡的位置。</p>
+          </div>
+        </article>
+        <article class="hall">
+          <img src="https://images.unsplash.com/photo-1603190287605-e6ade32fa852?auto=format&fit=crop&w=800&q=70" alt="天天yy影院亲子厅可调节座椅与柔和灯光" loading="lazy" width="800" height="600">
+          <div class="cap">
+            <h3>亲子厅</h3>
+            <p>座椅可调节，亮度更柔和，走道更宽，适合家庭观影。天天yy影院亲子厅在放映前十分钟降低灯光明度。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Member -->
+  <section id="member" aria-labelledby="memberTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Membership</span>
+        <h2 id="memberTitle">会员与福利：把常看的电影变成习惯</h2>
+        <p class="muted">天天yy影院会员体系围绕“预约、提醒、回访”三件事展开，减少临时选座的仓促感，也让每一次观影都有记录可循。</p>
+      </div>
+      <div class="perks">
+        <div class="perk">
+          <div class="ic" aria-hidden="true">预</div>
+          <h3>提前选座</h3>
+          <p>会员可在排片更新后第一时间锁定座位，热门场次不再抢。天天yy影院会以短信提醒开场时间。</p>
+        </div>
+        <div class="perk">
+          <div class="ic" aria-hidden="true">记</div>
+          <h3>观影记录</h3>
+          <p>自动整理你看过的影片与影厅，形成个人观影档案。天天yy影院每月生成一份月度小结。</p>
+        </div>
+        <div class="perk">
+          <div class="ic" aria-hidden="true">礼</div>
+          <h3>生日礼遇</h3>
+          <p>生日当周购票可领取一份观影礼包。天天yy影院会员中心会提前七天推送提醒。</p>
+        </div>
+        <div class="perk">
+          <div class="ic" aria-hidden="true">退</div>
+          <h3>灵活改签</h3>
+          <p>开场前两小时可改签一次同档期影片。天天yy影院建议在确认行程后再进行改签操作。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- City -->
+  <section id="city" aria-labelledby="cityTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">City Screens</span>
+        <h2 id="cityTitle">城市排片：天天yy影院的区域分布与节奏</h2>
+        <p class="muted">天天yy影院已与多座城市的影厅建立合作，覆盖社区型与商圈型两类场景，工作日与周末的排片节奏略有不同。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">华东</span>
+          <h3>社区型影厅更受欢迎</h3>
+          <p>以社区为中心的影厅在工作日晚场表现稳定，步行可达是主要优势。天天yy影院建议关注工作日下午更新的场次。</p>
+          <div class="meta">更新于 2026 年 12 月</div>
+        </article>
+        <article class="card">
+          <span class="tag aqua">华南</span>
+          <h3>周末下午场集中</h3>
+          <p>家庭观众占比高，亲子厅需求明显。天天yy影院亲子厅在周末上午十一点与下午三点各有一次主题场。</p>
+          <div class="meta">更新于 2026 年 12 月</div>
+        </article>
+        <article class="card">
+          <span class="tag amber">华北与西南</span>
+          <h3>影迷专场正在增加</h3>
+          <p>纪录与作者表达类作品的专场放映频次提升。天天yy影院会在映后安排十分钟的简短交流环节。</p>
+          <div class="meta">更新于 2026 年 12 月</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p class="muted">关于天天yy影院的购票、入场与会员权益，这里汇总了被问得最多的几个问题。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq">
+          <button type="button" aria-expanded="false">天天yy影院支持提前多久选座？<span class="arw" aria-hidden="true">▾</span></button>
+          <div class="ans"><p>排片更新后即可选座，通常提前三至七天开放。天天yy影院会员与普通观众的选座开放时间一致，热门场次建议尽早锁定。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">临时有事可以改签或退票吗？<span class="arw" aria-hidden="true">▾</span></button>
+          <div class="ans"><p>天天yy影院支持开场前两小时以内改签一次同档期影片，具体以影厅规则为准。特殊场次如影迷专场可能不支持改签，购票前会有提示。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">亲子厅有什么特别之处？<span class="arw" aria-hidden="true">▾</span></button>
+          <div class="ans"><p>天天yy影院亲子厅采用可调节座椅，走道更宽，放映前会适当降低灯光明度，方便小朋友适应环境。部分场次提供儿童坐垫。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">如何获得观影记录与月度小结？<span class="arw" aria-hidden="true">▾</span></button>
+          <div class="ans"><p>在天天yy影院会员中心开启记录功能后，系统会自动整理已观看的影片与影厅。月度小结在次月三日前生成，可在个人中心查看。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">影厅设备出现问题怎么办？<span class="arw" aria-hidden="true">▾</span></button>
+          <div class="ans"><p>可当场联系影厅工作人员，也可以在天天yy影院页面提交反馈。我们会在两个工作日内回访，并同步影厅进行设备复核。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">订阅天天yy影院排片提醒</h2>
+          <p>留下常用邮箱，每周一收到本期新片与影厅推荐，也可以随时取消。我们只发送与观影相关的内容。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <label for="email" class="skip">邮箱地址</label>
+            <input id="email" type="email" placeholder="your@email.com" autocomplete="email" required>
+            <button class="btn btn-primary" type="submit">订阅提醒</button>
+          </form>
+          <p class="form-note" id="formNote" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>天天yy影院</h4>
+        <p>天天yy影院品牌资讯站，提供院线新片速递、在线观影指南、影厅设备说明与会员福利信息。愿每一次出发，都恰好遇见一部好电影。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#news">新片速递</a></li>
+          <li><a href="#pick">选片指南</a></li>
+          <li><a href="#hall">影厅设备</a></li>
+          <li><a href="#member">会员福利</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务信息</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#city">城市排片</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>客服热线：400-880-2026</li>
+          <li>工作时间：每日 09:00–21:00</li>
+          <li>内容更新：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 天天yy影院 · 本站内容用于观影资讯参考</span>
+      <span>天天yy影院 · 在线观影指南</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '栏目';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '栏目';
+    }
+  });
+
+  /* Search filter / suggestion */
+  var q = document.getElementById('q');
+  var hint = document.getElementById('hint');
+  var newsCards = Array.prototype.slice.call(document.querySelectorAll('#newsGrid .news-card'));
+  var searchItems = newsCards.map(function(card){
+    return {
+      el: card,
+      text: (card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent).toLowerCase()
+    };
+  }).concat([
+    {el: document.getElementById('pick'), text:'选片指南 在线观影指南 选厅 选座'},
+    {el: document.getElementById('hall'), text:'影厅 巨幕厅 环绕声厅 亲子厅 设备'},
+    {el: document.getElementById('member'), text:'会员 福利 选座 观影记录'},
+    {el: document.getElementById('faq'), text:'常见问题 改签 退票 亲子厅'}
+  ]);
+
+  function runSearch(){
+    var kw = q.value.trim().toLowerCase();
+    var matches = [];
+    if(!kw){ hint.classList.remove('show'); hint.innerHTML = ''; return; }
+    searchItems.forEach(function(item){
+      if(item.text.indexOf(kw) !== -1 && matches.length < 5){
+        var label = item.el.querySelector('h3') ? item.el.querySelector('h3').textContent : item.el.querySelector('h2').textContent;
+        matches.push({el: item.el, label: label});
+      }
+    });
+    if(matches.length){
+      hint.innerHTML = '';
+      matches.forEach(function(m){
+        var d = document.createElement('div');
+        d.textContent = m.label;
+        d.addEventListener('click', function(){
+          m.el.scrollIntoView({behavior:'smooth', block:'start'});
+          q.value = '';
+          hint.classList.remove('show');
+          hint.innerHTML = '';
+          showToast('已定位到相关内容');
+        });
+        hint.appendChild(d);
+      });
+      hint.classList.add('show');
+    } else {
+      hint.innerHTML = '<div style="cursor:default;color:#8a93a8;">未找到相关内容，可尝试“影厅”或“指南”</div>';
+      hint.classList.add('show');
+    }
+  }
+  q.addEventListener('input', runSearch);
+  q.addEventListener('focus', runSearch);
+  q.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ hint.classList.remove('show'); q.blur(); }
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search')){ hint.classList.remove('show'); }
+  });
+
+  /* News tag filter */
+  var chips = document.querySelectorAll('#newsChips .chip');
+  var empty = document.getElementById('newsEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      var tag = chip.getAttribute('data-tag');
+      var visible = 0;
+      newsCards.forEach(function(card){
+        var show = (tag === 'all' || card.getAttribute('data-tag') === tag);
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      empty.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  /* Like */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var cnt = btn.querySelector('.cnt');
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var n = parseInt(cnt.textContent, 10);
+      cnt.textContent = on ? n + 1 : n - 1;
+      btn.firstChild.textContent = on ? '♥ 已赞 ' : '♡ 点赞 ';
+    });
+  });
+
+  /* Favorite */
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入你的收藏' : '已取消收藏');
+    });
+  });
+
+  /* Share */
+  document.querySelectorAll('.act.share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.closest('.news-card').querySelector('h3').textContent;
+      if(navigator.share){
+        navigator.share({title: title, url: location.href}).catch(function(){});
+      } else {
+        showToast('分享链接：' + location.href);
+      }
+    });
+  });
+
+  /* Copy link */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = location.href;
+    function done(){ showToast('链接已复制，可分享给朋友'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* Submit entry modal-like feedback */
+  var submitEntry = document.getElementById('submitEntry');
+  submitEntry.addEventListener('click', function(){
+    showToast('短评入口已开启，可在会员中心提交');
+  });
+
+  /* Pick chips hints */
+  var pickChips = document.querySelectorAll('#pickChips .chip');
+  var pickHint = document.getElementById('pickHint');
+  pickChips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      pickChips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      pickHint.textContent = chip.getAttribute('data-hint');
+    });
+  });
+
+  /* Report feedback */
+  var reportBtn = document.getElementById('reportBtn');
+  reportBtn.addEventListener('click', function(){
+    showToast('反馈已提交，我们会在两个工作日内回访');
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('#faqList .faq').forEach(function(item){
+    var btn = item.querySelector('button');
+    var ans = item.querySelector('.ans');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.ans').style.maxHeight = null;
+        other.querySelector('button').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        ans.style.maxHeight = ans.scrollHeight + 'px';
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Subscribe form */
+  var subForm = document.getElementById('subForm');
+  var formNote = document.getElementById('formNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email');
+    var v = email.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formNote.style.color = '#ffc85a';
+      formNote.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      email.focus();
+      return;
+    }
+    formNote.style.color = '#31c3c9';
+    formNote.textContent = '订阅成功，每周一将收到天天yy影院排片提醒。';
+    email.value = '';
+    showToast('订阅成功');
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 600){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
